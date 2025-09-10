@@ -225,7 +225,7 @@
             this.label10.TabIndex = 0;
             this.label10.Text = "Registration";
             // 
-            // Form1
+            // frmRegistration
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -250,8 +250,9 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label10);
             this.Controls.Add(this.label1);
-            this.Name = "Form1";
+            this.Name = "frmRegistration";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.frmRegistration_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
