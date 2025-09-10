@@ -13,16 +13,16 @@ namespace _03_Laboratory_Exercise_1
 {
     public partial class frmConfirmation : Form
     {
-        frmConfirmation frmConfirm;
+        
         public frmConfirmation()
         {
             InitializeComponent();
-            frmConfirm = new frmConfirmation();
+            
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-            frmConfirm.Close();
+            MessageBox.Show("Registration Successful!!!");
         }
 
         private void frmConfirmation_Load(object sender, EventArgs e)
@@ -30,10 +30,10 @@ namespace _03_Laboratory_Exercise_1
             lblStudentNo.Text = StudentInformationClass.SetStudentNo.ToString();
             lblName.Text = StudentInformationClass.SetFullName;
             lblProgram.Text = StudentInformationClass.SetProgram;
-            lblAge.Text = StudentInformationClass.SetBirthday;
-            lblBirthday.Text = StudentInformationClass.SetGender;
-            lblGender.Text = StudentInformationClass.SetContactNo.ToString();
-            lblProgram.Text = StudentInformationClass.SetAge.ToString();
+            lblAge.Text = StudentInformationClass.SetAge.ToString();
+            lblBirthday.Text = StudentInformationClass.SetBirthday;
+            lblGender.Text = StudentInformationClass.SetGender.ToString();
+            lblProgram.Text = StudentInformationClass.SetProgram.ToString();
         }
     }
 }

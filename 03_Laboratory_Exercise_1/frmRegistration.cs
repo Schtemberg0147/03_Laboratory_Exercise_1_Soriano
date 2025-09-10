@@ -44,6 +44,17 @@ namespace _03_Laboratory_Exercise_1
                 cbPrograms.Items.Add(ListOfProgram[i].ToString());
             }
 
+            string[] ListOfGender = new string[] {
+                "Male",
+                "Female",
+                "Non-Binary"
+            };
+
+            for (int i = 0; i < 3;  i++)
+            {
+                cbGender.Items.Add(ListOfGender[i].ToString());
+            }
+
         }
 
         public long StudentNumber(string studNum)
@@ -87,17 +98,32 @@ namespace _03_Laboratory_Exercise_1
 
         private void btnRegister_Click(object sender, EventArgs e)
         {
-            StudentInformationClass.SetFullName = FullName(txtLastName.Text,
-            txtFirstName.Text, txtMiddleInitial.Text);
-            StudentInformationClass.SetStudentNo = (int)StudentNumber(txtStudentNo.Text);
-            StudentInformationClass.SetProgram = cbPrograms.Text;
-            StudentInformationClass.SetGender = cbGender.Text;
-            StudentInformationClass.SetContactNo = (int)ContactNo(txtContactNo.Text);
-            StudentInformationClass.SetAge = Age(txtAge.Text);
-            StudentInformationClass.SetBirthday = datePickerBirthday.Value.ToString("yyyyMM-dd");
-            
-            frmConfirmation frm = new frmConfirmation();
-            frm.ShowDialog();
+            try
+            {
+                StudentInformationClass.SetFullName = FullName(txtLastName.Text,
+                txtFirstName.Text, txtMiddleInitial.Text);
+                StudentInformationClass.SetStudentNo = (int)StudentNumber(txtStudentNo.Text);
+                StudentInformationClass.SetProgram = cbPrograms.Text;
+                StudentInformationClass.SetGender = cbGender.Text;
+                StudentInformationClass.SetContactNo = (int)ContactNo(txtContactNo.Text);
+                StudentInformationClass.SetAge = Age(txtAge.Text);
+                StudentInformationClass.SetBirthday = datePickerBirthday.Value.ToString("yyyyMM-dd");
+
+                frmConfirmation frm = new frmConfirmation();
+                frm.ShowDialog();
+            }
+            catch (FormatException fe)
+            {
+                MessageBox.Show("Format Exception");
+            }
+            catch (ArgumentNullException an)
+            {
+                MessageBox.Show("Argument Null Exception");
+            }
+            catch (OverflowException of)
+            {
+                MessageBox.Show("Overflow Exception");
+            }
         }
     }
 }

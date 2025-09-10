@@ -19,7 +19,5 @@ namespace _03_Laboratory_Exercise_1.Delegates
         public static string SetGender = " ";
         public static string SetBirthday = " ";
         public static string SetFullName = " "; //First name + Middle initial + Last name
-
-        
     }
 }
