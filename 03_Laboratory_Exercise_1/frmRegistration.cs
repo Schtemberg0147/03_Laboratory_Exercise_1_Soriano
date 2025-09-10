@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace _03_Laboratory_Exercise_1
 {
-    public partial class Form1 : Form
+    public partial class frmRegistration : Form
     {
-        public Form1()
+        public frmRegistration()
         {
             InitializeComponent();
         }

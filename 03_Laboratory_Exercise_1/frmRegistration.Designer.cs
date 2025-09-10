@@ -1,6 +1,6 @@
 ﻿namespace _03_Laboratory_Exercise_1
 {
-    partial class Form1
+    partial class frmRegistration
     {
         /// <summary>
         /// Required designer variable.
@@ -37,16 +37,16 @@
             this.label7 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
-            this.registerButton = new System.Windows.Forms.Button();
-            this.birthdayDateTimePicker = new System.Windows.Forms.DateTimePicker();
-            this.programDropBox = new System.Windows.Forms.ComboBox();
-            this.studentNumberTextBox = new System.Windows.Forms.TextBox();
-            this.lastNameTextBox = new System.Windows.Forms.TextBox();
-            this.ageTextBox = new System.Windows.Forms.TextBox();
-            this.firstNameTextBox = new System.Windows.Forms.TextBox();
-            this.middleInitialTextBox = new System.Windows.Forms.TextBox();
-            this.contactNumberTextBox = new System.Windows.Forms.TextBox();
-            this.genderDropBox = new System.Windows.Forms.ComboBox();
+            this.btnRegister = new System.Windows.Forms.Button();
+            this.datePickerBirthday = new System.Windows.Forms.DateTimePicker();
+            this.cbPrograms = new System.Windows.Forms.ComboBox();
+            this.txtStudentNo = new System.Windows.Forms.TextBox();
+            this.txtLastName = new System.Windows.Forms.TextBox();
+            this.txtAge = new System.Windows.Forms.TextBox();
+            this.txtFirstName = new System.Windows.Forms.TextBox();
+            this.txtMiddleInitial = new System.Windows.Forms.TextBox();
+            this.txtContactNo = new System.Windows.Forms.TextBox();
+            this.cbGender = new System.Windows.Forms.ComboBox();
             this.label10 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
@@ -140,80 +140,80 @@
             this.label9.TabIndex = 8;
             this.label9.Text = "M.I.";
             // 
-            // registerButton
+            // btnRegister
             // 
-            this.registerButton.Location = new System.Drawing.Point(281, 364);
-            this.registerButton.Name = "registerButton";
-            this.registerButton.Size = new System.Drawing.Size(75, 23);
-            this.registerButton.TabIndex = 9;
-            this.registerButton.Text = "Register";
-            this.registerButton.UseVisualStyleBackColor = true;
-            this.registerButton.Click += new System.EventHandler(this.button1_Click);
+            this.btnRegister.Location = new System.Drawing.Point(281, 364);
+            this.btnRegister.Name = "btnRegister";
+            this.btnRegister.Size = new System.Drawing.Size(75, 23);
+            this.btnRegister.TabIndex = 9;
+            this.btnRegister.Text = "Register";
+            this.btnRegister.UseVisualStyleBackColor = true;
+            this.btnRegister.Click += new System.EventHandler(this.button1_Click);
             // 
-            // birthdayDateTimePicker
+            // datePickerBirthday
             // 
-            this.birthdayDateTimePicker.Location = new System.Drawing.Point(78, 321);
-            this.birthdayDateTimePicker.Name = "birthdayDateTimePicker";
-            this.birthdayDateTimePicker.Size = new System.Drawing.Size(200, 20);
-            this.birthdayDateTimePicker.TabIndex = 10;
+            this.datePickerBirthday.Location = new System.Drawing.Point(78, 321);
+            this.datePickerBirthday.Name = "datePickerBirthday";
+            this.datePickerBirthday.Size = new System.Drawing.Size(200, 20);
+            this.datePickerBirthday.TabIndex = 10;
             // 
-            // programDropBox
+            // cbPrograms
             // 
-            this.programDropBox.FormattingEnabled = true;
-            this.programDropBox.Location = new System.Drawing.Point(403, 103);
-            this.programDropBox.Name = "programDropBox";
-            this.programDropBox.Size = new System.Drawing.Size(121, 21);
-            this.programDropBox.TabIndex = 11;
+            this.cbPrograms.FormattingEnabled = true;
+            this.cbPrograms.Location = new System.Drawing.Point(403, 103);
+            this.cbPrograms.Name = "cbPrograms";
+            this.cbPrograms.Size = new System.Drawing.Size(121, 21);
+            this.cbPrograms.TabIndex = 11;
             // 
-            // studentNumberTextBox
+            // txtStudentNo
             // 
-            this.studentNumberTextBox.Location = new System.Drawing.Point(78, 104);
-            this.studentNumberTextBox.Name = "studentNumberTextBox";
-            this.studentNumberTextBox.Size = new System.Drawing.Size(100, 20);
-            this.studentNumberTextBox.TabIndex = 13;
+            this.txtStudentNo.Location = new System.Drawing.Point(78, 104);
+            this.txtStudentNo.Name = "txtStudentNo";
+            this.txtStudentNo.Size = new System.Drawing.Size(100, 20);
+            this.txtStudentNo.TabIndex = 13;
             // 
-            // lastNameTextBox
+            // txtLastName
             // 
-            this.lastNameTextBox.Location = new System.Drawing.Point(79, 165);
-            this.lastNameTextBox.Name = "lastNameTextBox";
-            this.lastNameTextBox.Size = new System.Drawing.Size(100, 20);
-            this.lastNameTextBox.TabIndex = 13;
+            this.txtLastName.Location = new System.Drawing.Point(79, 165);
+            this.txtLastName.Name = "txtLastName";
+            this.txtLastName.Size = new System.Drawing.Size(100, 20);
+            this.txtLastName.TabIndex = 13;
             // 
-            // ageTextBox
+            // txtAge
             // 
-            this.ageTextBox.Location = new System.Drawing.Point(78, 231);
-            this.ageTextBox.Name = "ageTextBox";
-            this.ageTextBox.Size = new System.Drawing.Size(100, 20);
-            this.ageTextBox.TabIndex = 13;
+            this.txtAge.Location = new System.Drawing.Point(78, 231);
+            this.txtAge.Name = "txtAge";
+            this.txtAge.Size = new System.Drawing.Size(100, 20);
+            this.txtAge.TabIndex = 13;
             // 
-            // firstNameTextBox
+            // txtFirstName
             // 
-            this.firstNameTextBox.Location = new System.Drawing.Point(466, 146);
-            this.firstNameTextBox.Name = "firstNameTextBox";
-            this.firstNameTextBox.Size = new System.Drawing.Size(100, 20);
-            this.firstNameTextBox.TabIndex = 13;
+            this.txtFirstName.Location = new System.Drawing.Point(466, 146);
+            this.txtFirstName.Name = "txtFirstName";
+            this.txtFirstName.Size = new System.Drawing.Size(100, 20);
+            this.txtFirstName.TabIndex = 13;
             // 
-            // middleInitialTextBox
+            // txtMiddleInitial
             // 
-            this.middleInitialTextBox.Location = new System.Drawing.Point(611, 149);
-            this.middleInitialTextBox.Name = "middleInitialTextBox";
-            this.middleInitialTextBox.Size = new System.Drawing.Size(100, 20);
-            this.middleInitialTextBox.TabIndex = 13;
+            this.txtMiddleInitial.Location = new System.Drawing.Point(611, 149);
+            this.txtMiddleInitial.Name = "txtMiddleInitial";
+            this.txtMiddleInitial.Size = new System.Drawing.Size(100, 20);
+            this.txtMiddleInitial.TabIndex = 13;
             // 
-            // contactNumberTextBox
+            // txtContactNo
             // 
-            this.contactNumberTextBox.Location = new System.Drawing.Point(470, 302);
-            this.contactNumberTextBox.Name = "contactNumberTextBox";
-            this.contactNumberTextBox.Size = new System.Drawing.Size(100, 20);
-            this.contactNumberTextBox.TabIndex = 13;
+            this.txtContactNo.Location = new System.Drawing.Point(470, 302);
+            this.txtContactNo.Name = "txtContactNo";
+            this.txtContactNo.Size = new System.Drawing.Size(100, 20);
+            this.txtContactNo.TabIndex = 13;
             // 
-            // genderDropBox
+            // cbGender
             // 
-            this.genderDropBox.FormattingEnabled = true;
-            this.genderDropBox.Location = new System.Drawing.Point(403, 231);
-            this.genderDropBox.Name = "genderDropBox";
-            this.genderDropBox.Size = new System.Drawing.Size(121, 21);
-            this.genderDropBox.TabIndex = 11;
+            this.cbGender.FormattingEnabled = true;
+            this.cbGender.Location = new System.Drawing.Point(403, 231);
+            this.cbGender.Name = "cbGender";
+            this.cbGender.Size = new System.Drawing.Size(121, 21);
+            this.cbGender.TabIndex = 11;
             // 
             // label10
             // 
@@ -230,16 +230,16 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.contactNumberTextBox);
-            this.Controls.Add(this.middleInitialTextBox);
-            this.Controls.Add(this.firstNameTextBox);
-            this.Controls.Add(this.ageTextBox);
-            this.Controls.Add(this.lastNameTextBox);
-            this.Controls.Add(this.studentNumberTextBox);
-            this.Controls.Add(this.genderDropBox);
-            this.Controls.Add(this.programDropBox);
-            this.Controls.Add(this.birthdayDateTimePicker);
-            this.Controls.Add(this.registerButton);
+            this.Controls.Add(this.txtContactNo);
+            this.Controls.Add(this.txtMiddleInitial);
+            this.Controls.Add(this.txtFirstName);
+            this.Controls.Add(this.txtAge);
+            this.Controls.Add(this.txtLastName);
+            this.Controls.Add(this.txtStudentNo);
+            this.Controls.Add(this.cbGender);
+            this.Controls.Add(this.cbPrograms);
+            this.Controls.Add(this.datePickerBirthday);
+            this.Controls.Add(this.btnRegister);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.label8);
             this.Controls.Add(this.label7);
@@ -268,16 +268,16 @@
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.Button registerButton;
-        private System.Windows.Forms.DateTimePicker birthdayDateTimePicker;
-        private System.Windows.Forms.ComboBox programDropBox;
-        private System.Windows.Forms.TextBox studentNumberTextBox;
-        private System.Windows.Forms.TextBox lastNameTextBox;
-        private System.Windows.Forms.TextBox ageTextBox;
-        private System.Windows.Forms.TextBox firstNameTextBox;
-        private System.Windows.Forms.TextBox middleInitialTextBox;
-        private System.Windows.Forms.TextBox contactNumberTextBox;
-        private System.Windows.Forms.ComboBox genderDropBox;
+        private System.Windows.Forms.Button btnRegister;
+        private System.Windows.Forms.DateTimePicker datePickerBirthday;
+        private System.Windows.Forms.ComboBox cbPrograms;
+        private System.Windows.Forms.TextBox txtStudentNo;
+        private System.Windows.Forms.TextBox txtLastName;
+        private System.Windows.Forms.TextBox txtAge;
+        private System.Windows.Forms.TextBox txtFirstName;
+        private System.Windows.Forms.TextBox txtMiddleInitial;
+        private System.Windows.Forms.TextBox txtContactNo;
+        private System.Windows.Forms.ComboBox cbGender;
         private System.Windows.Forms.Label label10;
     }
 }
