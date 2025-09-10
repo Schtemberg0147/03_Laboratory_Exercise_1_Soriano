@@ -35,14 +35,14 @@
             this.label5 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
-            this.btnSubmit = new System.Windows.Forms.Label();
             this.lblContactNo = new System.Windows.Forms.Label();
             this.lblGender = new System.Windows.Forms.Label();
             this.lblBirthday = new System.Windows.Forms.Label();
-            this.lblName = new System.Windows.Forms.Label();
             this.lblAge = new System.Windows.Forms.Label();
+            this.lblName = new System.Windows.Forms.Label();
+            this.lblProgram = new System.Windows.Forms.Label();
             this.lblStudentNo = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
+            this.btnSubmit = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // studentNumberLabel
@@ -108,41 +108,41 @@
             this.label7.TabIndex = 6;
             this.label7.Text = "Contact Number:";
             // 
-            // btnSubmit
-            // 
-            this.btnSubmit.AutoSize = true;
-            this.btnSubmit.Location = new System.Drawing.Point(244, 316);
-            this.btnSubmit.Name = "btnSubmit";
-            this.btnSubmit.Size = new System.Drawing.Size(62, 13);
-            this.btnSubmit.TabIndex = 13;
-            this.btnSubmit.Text = "xxxxxxxxxxx";
-            // 
             // lblContactNo
             // 
             this.lblContactNo.AutoSize = true;
-            this.lblContactNo.Location = new System.Drawing.Point(244, 259);
+            this.lblContactNo.Location = new System.Drawing.Point(244, 316);
             this.lblContactNo.Name = "lblContactNo";
             this.lblContactNo.Size = new System.Drawing.Size(62, 13);
-            this.lblContactNo.TabIndex = 12;
+            this.lblContactNo.TabIndex = 13;
             this.lblContactNo.Text = "xxxxxxxxxxx";
             // 
             // lblGender
             // 
             this.lblGender.AutoSize = true;
-            this.lblGender.Location = new System.Drawing.Point(244, 213);
+            this.lblGender.Location = new System.Drawing.Point(244, 259);
             this.lblGender.Name = "lblGender";
             this.lblGender.Size = new System.Drawing.Size(62, 13);
-            this.lblGender.TabIndex = 11;
+            this.lblGender.TabIndex = 12;
             this.lblGender.Text = "xxxxxxxxxxx";
             // 
             // lblBirthday
             // 
             this.lblBirthday.AutoSize = true;
-            this.lblBirthday.Location = new System.Drawing.Point(244, 175);
+            this.lblBirthday.Location = new System.Drawing.Point(244, 213);
             this.lblBirthday.Name = "lblBirthday";
             this.lblBirthday.Size = new System.Drawing.Size(62, 13);
-            this.lblBirthday.TabIndex = 10;
+            this.lblBirthday.TabIndex = 11;
             this.lblBirthday.Text = "xxxxxxxxxxx";
+            // 
+            // lblAge
+            // 
+            this.lblAge.AutoSize = true;
+            this.lblAge.Location = new System.Drawing.Point(244, 175);
+            this.lblAge.Name = "lblAge";
+            this.lblAge.Size = new System.Drawing.Size(62, 13);
+            this.lblAge.TabIndex = 10;
+            this.lblAge.Text = "xxxxxxxxxxx";
             // 
             // lblName
             // 
@@ -153,14 +153,14 @@
             this.lblName.TabIndex = 9;
             this.lblName.Text = "xxxxxxxxxxx";
             // 
-            // lblAge
+            // lblProgram
             // 
-            this.lblAge.AutoSize = true;
-            this.lblAge.Location = new System.Drawing.Point(244, 127);
-            this.lblAge.Name = "lblAge";
-            this.lblAge.Size = new System.Drawing.Size(62, 13);
-            this.lblAge.TabIndex = 8;
-            this.lblAge.Text = "xxxxxxxxxxx";
+            this.lblProgram.AutoSize = true;
+            this.lblProgram.Location = new System.Drawing.Point(244, 127);
+            this.lblProgram.Name = "lblProgram";
+            this.lblProgram.Size = new System.Drawing.Size(62, 13);
+            this.lblProgram.TabIndex = 8;
+            this.lblProgram.Text = "xxxxxxxxxxx";
             // 
             // lblStudentNo
             // 
@@ -171,28 +171,28 @@
             this.lblStudentNo.TabIndex = 7;
             this.lblStudentNo.Text = "xxxxxxxxxxx";
             // 
-            // button1
+            // btnSubmit
             // 
-            this.button1.Location = new System.Drawing.Point(149, 369);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(75, 23);
-            this.button1.TabIndex = 14;
-            this.button1.Text = "Submit";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
+            this.btnSubmit.Location = new System.Drawing.Point(149, 369);
+            this.btnSubmit.Name = "btnSubmit";
+            this.btnSubmit.Size = new System.Drawing.Size(75, 23);
+            this.btnSubmit.TabIndex = 14;
+            this.btnSubmit.Text = "Submit";
+            this.btnSubmit.UseVisualStyleBackColor = true;
+            this.btnSubmit.Click += new System.EventHandler(this.button1_Click);
             // 
             // frmConfirmation
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(370, 450);
-            this.Controls.Add(this.button1);
             this.Controls.Add(this.btnSubmit);
             this.Controls.Add(this.lblContactNo);
             this.Controls.Add(this.lblGender);
             this.Controls.Add(this.lblBirthday);
-            this.Controls.Add(this.lblName);
             this.Controls.Add(this.lblAge);
+            this.Controls.Add(this.lblName);
+            this.Controls.Add(this.lblProgram);
             this.Controls.Add(this.lblStudentNo);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label6);
@@ -203,6 +203,7 @@
             this.Controls.Add(this.studentNumberLabel);
             this.Name = "frmConfirmation";
             this.Text = "frmConfirmation";
+            this.Load += new System.EventHandler(this.frmConfirmation_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -217,13 +218,13 @@
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Label btnSubmit;
         private System.Windows.Forms.Label lblContactNo;
         private System.Windows.Forms.Label lblGender;
         private System.Windows.Forms.Label lblBirthday;
-        private System.Windows.Forms.Label lblName;
         private System.Windows.Forms.Label lblAge;
+        private System.Windows.Forms.Label lblName;
+        private System.Windows.Forms.Label lblProgram;
         private System.Windows.Forms.Label lblStudentNo;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnSubmit;
     }
 }
