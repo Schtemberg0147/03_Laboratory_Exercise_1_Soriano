@@ -60,6 +60,7 @@ namespace _03_Laboratory_Exercise_1
             {
                 _ContactNo = long.Parse(Contact);
             }
+            
 
             return _ContactNo;
         }
