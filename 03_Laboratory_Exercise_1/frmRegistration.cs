@@ -8,12 +8,14 @@ using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using _03_Laboratory_Exercise_1.Delegates;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace _03_Laboratory_Exercise_1
 {
     public partial class frmRegistration : Form
     {
+
         // private variables declaration
         private string _FullName;
         private int _Age;
@@ -23,11 +25,6 @@ namespace _03_Laboratory_Exercise_1
         public frmRegistration()
         {
             InitializeComponent();
-        }
-
-        private void button1_Click(object sender, EventArgs e)
-        {
-
         }
 
         private void frmRegistration_Load(object sender, EventArgs e)
@@ -85,6 +82,21 @@ namespace _03_Laboratory_Exercise_1
             }
 
             return _Age;
+        }
+
+        private void btnRegister_Click(object sender, EventArgs e)
+        {
+            StudentInformationClass.SetFullName = FullName(txtLastName.Text,
+            txtFirstName.Text, txtMiddleInitial.Text);
+            StudentInformationClass.SetStudentNo = (int)StudentNumber(txtStudentNo.Text);
+            StudentInformationClass.SetProgram = cbPrograms.Text;
+            StudentInformationClass.SetGender = cbGender.Text;
+            StudentInformationClass.SetContactNo = (int)ContactNo(txtContactNo.Text);
+            StudentInformationClass.SetAge = Age(txtAge.Text);
+            StudentInformationClass.SetBirthday = datePickerBirthday.Value.ToString("yyyyMM-dd");
+            
+            frmConfirmation frm = new frmConfirmation();
+            frm.ShowDialog();
         }
     }
 }
